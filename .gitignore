@@ -1,0 +1,33 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android / signing
+android/local.properties
+*.keystore
+*.jks
+key.properties
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Large / personal assets kept only on my PC (see README "Current status")
+06_sleep_on_time/assets/audio/sleep.mp3
+06_sleep_on_time/assets/image/profile.jpg
+06_sleep_on_time/assets/image/sleep_bgpng.png
+05_ui_practice_app/assets/image/profile.jpg
