@@ -22,7 +22,6 @@ This repository is the Flutter chapter of the same learning journey as my [Kotli
 | 8. Asynchronous work | `Future`, `async`/`await`, `try`/`catch`, `Timer.periodic` | Audio controller, sleep timer |
 | 9. Assets and packages | `Image.asset`, `AssetImage`, `audioplayers` | Profile and simulator screens, sleep app |
 
-Topics such as API integration, databases, local storage, streams, and state-management packages are **not** in this repository yet, because I have not practised them in these projects.
 
 ---
 
